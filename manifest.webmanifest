@@ -1,0 +1,16 @@
+{
+  "name": "촬영 세팅 로드맵",
+  "short_name": "세팅 로드맵",
+  "description": "카메라·모니터링·무선·배터리 장비를 고르면 세팅이 그려지고 PDF 장비 리스트로 받는 촬영 세팅 시뮬레이터",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1f3fd1",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
